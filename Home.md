@@ -1,7 +1,9 @@
 💊 Controlo de Medicamentos
+
 Bem-vindo ao repositório do nosso Sistema de Controlo de Medicamentos! Uma aplicação web desenvolvida para simplificar a gestão de tratamentos e o controlo de gastos com saúde.
 
 💡 A Ideia do Projeto
+
 Gerir múltiplos medicamentos pode ser um desafio. Lembrar de cada um, controlar os custos e manter um histórico organizado são tarefas que consomem tempo e energia. A nossa aplicação nasceu para resolver esse problema, oferecendo uma plataforma centralizada e intuitiva onde cada utilizador pode criar o seu perfil e gerir as suas compras de medicamentos de forma privada e segura.
 
 O objetivo é transformar a desorganização em clareza, permitindo que os utilizadores visualizem os seus gastos através de um dashboard interativo e mantenham o foco no que realmente importa: a saúde.
