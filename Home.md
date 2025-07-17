@@ -17,9 +17,8 @@ O objetivo é transformar a desorganização em clareza, permitindo que os utili
 
 * Interface Limpa e Responsiva: Uma experiência de utilizador agradável, construída com HTML, Tailwind CSS e JavaScript.
 
-🚀 Tecnologias Utilizadas
-Este projeto foi construído com um conjunto de tecnologias modernas e robustas, separadas em Backend e Frontend.
 
+🚀 Tecnologias Utilizadas
 Backend
 * Java 17: Linguagem de programação principal.
 
