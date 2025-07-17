@@ -1,6 +1,6 @@
-💊 Controlo de Medicamentos
+💊 Controle de Medicamentos
 
-Bem-vindo ao repositório do nosso Sistema de Controlo de Medicamentos! Uma aplicação web desenvolvida para simplificar a gestão de tratamentos e o controlo de gastos com saúde.
+Bem-vindo ao repositório do nosso Sistema de Controle de Medicamentos! Uma aplicação web desenvolvida para simplificar a gestão de tratamentos e o controle de gastos com saúde.
 
 💡 A Ideia do Projeto
 
