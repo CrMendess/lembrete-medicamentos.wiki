@@ -1,23 +1,43 @@
-<html>
-<body>
-<!--StartFragment--><h1><span class="selected">💊 Controle de Medicamentos</span></h1><p><span class="selected">Bem-vindo ao repositório do nosso Sistema de Controle de Medicamentos! Uma aplicação web desenvolvida para simplificar a gestão de tratamentos e o controle de gastos com saúde.</span></p><h3><span class="selected">💡 A Ideia do Projeto</span></h3><p><span class="selected">Gerenciar múltiplos medicamentos pode ser um desafio. Lembrar de cada um, controlar os custos e manter um histórico organizado são tarefas que consomem tempo e energia. Nossa aplicação nasceu para resolver esse problema, oferecendo uma plataforma centralizada e intuitiva onde cada usuário pode criar seu perfil e gerenciar suas compras de medicamentos de forma privada e segura.</span></p><p><span class="selected">O objetivo é transformar a desorganização em clareza, permitindo que os usuários visualizem seus gastos através de um dashboard interativo e mantenham o foco no que realmente importa: a saúde.</span></p><h3><span class="selected">✨ Principais Funcionalidades</span></h3><ul><li><p><strong><span class="selected">Perfis de Usuário:</span></strong><span class="selected"> Crie e acesse perfis individuais. Cada usuário só vê os seus próprios dados.</span></p></li><li><p><strong><span class="selected">CRUD Completo:</span></strong><span class="selected"> Adicione, visualize, edite e exclua registros de compra de medicamentos.</span></p></li><li><p><strong><span class="selected">Dashboard Interativo:</span></strong><span class="selected"> Analise seus gastos com gráficos dinâmicos, agrupados por tipo de tratamento.</span></p></li><li><p><strong><span class="selected">Filtros Inteligentes:</span></strong><span class="selected"> Refine a visualização no dashboard com filtros interdependentes por nome, laboratório e tipo de tratamento.</span></p></li><li><p><strong><span class="selected">Interface Limpa e Responsiva:</span></strong><span class="selected"> Uma experiência de usuário agradável, construída com HTML, Tailwind CSS e JavaScript.</span></p></li></ul><h3><span class="selected">🚀 Tecnologias Utilizadas</span></h3><p><span class="selected">Este projeto foi construído com um conjunto de tecnologias modernas e robustas, separadas em Backend e Frontend.</span></p><h4><strong><span class="selected">Backend</span></strong></h4>
+💊 Controlo de Medicamentos
+Bem-vindo ao repositório do nosso Sistema de Controlo de Medicamentos! Uma aplicação web desenvolvida para simplificar a gestão de tratamentos e o controlo de gastos com saúde.
 
-Tecnologia > Descrição
+💡 A Ideia do Projeto
+Gerir múltiplos medicamentos pode ser um desafio. Lembrar de cada um, controlar os custos e manter um histórico organizado são tarefas que consomem tempo e energia. A nossa aplicação nasceu para resolver esse problema, oferecendo uma plataforma centralizada e intuitiva onde cada utilizador pode criar o seu perfil e gerir as suas compras de medicamentos de forma privada e segura.
 
-Java 17 > Linguagem de programação principal.
+O objetivo é transformar a desorganização em clareza, permitindo que os utilizadores visualizem os seus gastos através de um dashboard interativo e mantenham o foco no que realmente importa: a saúde.
 
-Spring Boot > Framework para criar a API REST de forma ágil e segura.
+✨ Principais Funcionalidades
+* Perfis de Utilizador: Crie e aceda a perfis individuais. Cada utilizador só vê os seus próprios dados.
 
-Spring Data JPA > Camada de persistência para comunicação com o banco de dados.
+* CRUD Completo: Adicione, visualize, edite e exclua registos de compra de medicamentos.
 
-MySQL > Banco de dados relacional para armazenar os dados.
+* Dashboard Interativo: Analise os seus gastos com gráficos dinâmicos, agrupados por tipo de tratamento.
 
-Maven > Ferramenta para gerenciamento de dependências e build do projeto.
+* Filtros Inteligentes: Refine a visualização no dashboard com filtros interdependentes por nome, laboratório e tipo de tratamento.
 
-Swagger (SpringDoc) | Documentação interativa da API.
+* Interface Limpa e Responsiva: Uma experiência de utilizador agradável, construída com HTML, Tailwind CSS e JavaScript.
 
-<h3><span class="selected">⚙️ Como Executar o Projeto</span></h3><p><span class="selected">Para rodar a aplicação localmente, siga estes passos:</span></p><ol><li><p><strong><span class="selected">Clone o repositório:</span></strong></p><pre><code><span class="selected">git clone [URL-DO-SEU-REPOSITORIO]
-</span><br class="ProseMirror-trailingBreak"></code></pre></li><li><p><strong><span class="selected">Configure o Banco de Dados:</span></strong></p><ul><li><p><span class="selected">Abra o arquivo </span><code><span class="selected">src/main/resources/application.properties</span></code><span class="selected">.</span></p></li><li><p><span class="selected">Altere as propriedades </span><code><span class="selected">spring.datasource.url</span></code><span class="selected">, </span><code><span class="selected">spring.datasource.username</span></code><span class="selected"> e </span><code><span class="selected">spring.datasource.password</span></code><span class="selected"> com as credenciais do seu banco de dados MySQL.</span></p></li></ul></li><li><p><strong><span class="selected">Execute a Aplicação:</span></strong></p><ul><li><p><span class="selected">Navegue até a pasta raiz do projeto no seu terminal.</span></p></li><li><p><span class="selected">Execute o seguinte comando Maven:</span></p></li></ul><pre><code><span class="selected">mvn clean spring-boot:run
-</span><br class="ProseMirror-trailingBreak"></code></pre></li><li><p><strong><span class="selected">Acesse a Aplicação:</span></strong></p><ul><li><p><span class="selected">Abra seu navegador e acesse: </span><code><span class="selected">http://localhost:8080</span></code></p></li></ul></li></ol><!--EndFragment-->
-</body>
-</html>
+🚀 Tecnologias Utilizadas
+Este projeto foi construído com um conjunto de tecnologias modernas e robustas, separadas em Backend e Frontend.
+
+Backend
+* Java 17: Linguagem de programação principal.
+
+* Spring Boot: Framework para criar a API REST de forma ágil e segura.
+
+* Spring Data JPA: Camada de persistência para comunicação com a base de dados.
+
+* MySQL: Base de dados relacional para armazenar os dados.
+
+* Maven: Ferramenta para gestão de dependências e build do projeto.
+
+* Swagger (SpringDoc): Documentação interativa da API.
+
+Frontend
+* HTML5: Estrutura da aplicação web.
+
+* Tailwind CSS: Framework CSS para uma estilização rápida e moderna.
+
+* JavaScript (Vanilla): Linguagem para criar toda a interatividade e lógica do lado do cliente.
+
+* Chart.js: Biblioteca para a renderização dos gráficos no dashboard.
