@@ -4,10 +4,15 @@
 Tecnologia | Descrição
 -- | --
 Java 17 | Linguagem de programação principal.
+
 Spring Boot | Framework para criar a API REST de forma ágil e segura.
+
 Spring Data JPA | Camada de persistência para comunicação com o banco de dados.
+
 MySQL | Banco de dados relacional para armazenar os dados.
+
 Maven | Ferramenta para gerenciamento de dependências e build do projeto.
+
 Swagger (SpringDoc) | Documentação interativa da API.
 
 <h3><span class="selected">⚙️ Como Executar o Projeto</span></h3><p><span class="selected">Para rodar a aplicação localmente, siga estes passos:</span></p><ol><li><p><strong><span class="selected">Clone o repositório:</span></strong></p><pre><code><span class="selected">git clone [URL-DO-SEU-REPOSITORIO]
